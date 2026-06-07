@@ -1,0 +1,7 @@
+.git
+.next
+node_modules
+*.zip
+*.log
+.env
+src/app
